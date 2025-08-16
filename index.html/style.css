@@ -1,0 +1,69 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to top, #0a0a0a, #1a1a1a);
+  font-family: Arial, sans-serif;
+  text-align: center;
+  color: white;
+}
+
+h1, p {
+  margin: 5px 0;
+}
+
+#score {
+  font-size: 1.2em;
+  margin-top: 10px;
+}
+
+#gameArea {
+  width: 100%;
+  height: 80vh;
+  max-height: 600px;
+  position: relative;
+  overflow: hidden;
+  border: 2px solid #fff;
+  background: linear-gradient(to top, #001a33, #004466);
+  margin: 20px 0;
+}
+
+/* Player rocket */
+#player {
+  width: 50px;
+  height: 50px;
+  background: pink;
+  border-radius: 50%;
+  position: absolute;
+  box-shadow: 0 0 15px #ff69b4, 0 0 25px #ff1493 inset;
+}
+
+/* Stars sparkle */
+.star {
+  width: 15px;
+  height: 15px;
+  background: yellow;
+  border-radius: 50%;
+  position: absolute;
+  box-shadow: 0 0 8px #fff, 0 0 15px #ffff66 inset;
+  animation: twinkle 1s infinite alternate;
+}
+
+@keyframes twinkle {
+  0% { opacity: 0.5; transform: scale(0.8);}
+  100% { opacity: 1; transform: scale(1.2);}
+}
+
+/* Try Again button */
+#retryBtn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 1.2em;
+  background-color: pink;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+#retryBtn:hover {
+  background-color: #ff69b4;
+}
